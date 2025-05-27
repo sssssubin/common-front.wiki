@@ -1,5 +1,3 @@
-# ✅ GitHub Packages (npm) 사용 가이드
-
 ## 1. Personal Access Token 생성
 - GitHub에서 Personal Access Token(PAT)을 생성합니다.
 - 참고: [http://dev-panda.tistory.com/28](http://dev-panda.tistory.com/28)
@@ -104,7 +102,7 @@ export { SalesTable };
 
 ***
 
-3. 패키지 업로드 (Publish)
+## 3. 패키지 업로드 (Publish)
 ```bash
 npm login --registry=https://npm.pkg.github.com/
 # Username: GitHub 사용자명
@@ -116,7 +114,7 @@ npm run release
 
 ***
 
-4. 다른 프로젝트에서 패키지 설치 및 사용
+## 4. 다른 프로젝트에서 패키지 설치 및 사용
 #### 📄 .npmrc 설정 (사용 프로젝트 루트)
 ```less
 @sssssubin:registry=https://npm.pkg.github.com/
