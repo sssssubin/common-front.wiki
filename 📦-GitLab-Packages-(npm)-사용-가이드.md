@@ -25,8 +25,7 @@
   "files": ["dist"],
   "scripts": {
     "build": "vite build",
-    "prepublishOnly": "npm run build",
-    "release": "npm version patch && npm publish"
+    "release": "npm run build && npm version patch && npm publish && git push && git push --tags"
   },
   "publishConfig": {
     "registry": "https://gitlab.com/api/v4/projects/<프로젝트ID>/packages/npm/" 
