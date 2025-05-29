@@ -27,7 +27,7 @@
   "scripts": {
     "build": "vite build",
     "prepublishOnly": "npm run build",
-    "release": "npm version patch && npm publish && git push && git push --tags"
+    "release": "npm version patch && npm publish --registry=https://npm.pkg.github.com"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com/"
