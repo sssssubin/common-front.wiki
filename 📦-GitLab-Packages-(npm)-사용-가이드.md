@@ -9,7 +9,7 @@
 
 ```json
 {
-  "name": "@your-group/common-front",
+  "name": "@your-group/common_front",
   "version": "1.0.0",
   "main": "dist/index.cjs.js",
   "module": "dist/index.es.js",
@@ -29,11 +29,11 @@
     "release": "npm version patch && npm publish"
   },
   "publishConfig": {
-    "registry": "https://gitlab.com/api/v4/packages/npm/"
+    "registry": "https://gitlab.com/api/v4/projects/<프로젝트ID>/packages/npm/" 
   },
   "repository": {
     "type": "git",
-    "url": "https://gitlab.com/your-group/common-front.git"
+    "url": "https://gitlab.com/your-group/common_front.git"
   },
   "peerDependencies": {
     "vue": "^3.0.0"
@@ -51,8 +51,8 @@
 
 #### 🔧 .npmrc 설정 (패키지 루트)
 ```less
-@your-group:registry=https://gitlab.com/api/v4/packages/npm/
-//gitlab.com/api/v4/packages/npm/:_authToken=glpat-YourPersonalAccessToken
+@your-group:registry=https://gitlab.com/api/v4/projects/<프로젝트ID>/packages/npm/
+//gitlab.com/api/v4/projects/<프로젝트ID>/packages/npm/:_authToken=glpat-YourPersonalAccessToken
 ```
 ⚠️ ghp_YourPersonalAccessToken 부분은 실제 토큰으로 대체하세요.
 
@@ -101,23 +101,11 @@ export { SalesTable };
 
 ***
 
-## 3. 패키지 업로드 (Publish)
-```bash
-npm login --registry=https://gitlab.com/api/v4/packages/npm/
-// Username: GitLab 사용자명
-// Password: GitLab Personal Access Token (glpat-...)
-// Email: GitLab 계정 이메일
-
-npm run release
-```
-
-***
-
-## 4. 다른 프로젝트에서 패키지 설치 및 사용
+## 3. 다른 프로젝트에서 패키지 설치 및 사용
 #### 📄 .npmrc 설정 (사용 프로젝트 루트)
 ```less
-@your-group:registry=https://gitlab.com/api/v4/packages/npm/
-//gitlab.com/api/v4/packages/npm/:_authToken=glpat-YourPersonalAccessToken
+@your-group:registry=https://gitlab.com/api/v4/projects/<프로젝트ID>/packages/npm/
+//gitlab.com/api/v4/projects/<프로젝트ID>/packages/npm/:_authToken=glpat-YourPersonalAccessToken
 
 ```
 
@@ -125,14 +113,14 @@ npm run release
 
 #### 📦 설치
 ```bash
-npm install @sssssubin/common-front
+npm install @your-group/common_front
 ```
 ***
 
 #### ✅ 사용 예시
 ```js
-import { SalesTable } from '@sssssubin/common-front';
-import '@common-front/style.css';
+import { SalesTable } from '@your-group/common_front';
+import '@common_front/style.css';
 ```
 
 #### ✅ 참고사항
